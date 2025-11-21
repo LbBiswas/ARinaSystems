@@ -161,7 +161,7 @@
   display: flex;
   align-items: center;
   border-bottom: 4px solid;
-  border-image: linear-gradient(90deg, #00b16a 0%, #1ccfcf 100%) 1;
+  border-image: linear-gradient(90deg, #0891b2 0%, #06b6d4 100%) 1;
   transition: box-shadow 0.3s, transform 0.3s;
   margin-bottom: 0;
 }
@@ -205,14 +205,14 @@
 }
 /* --- Modern Contact Section --- */
 .contact-hero-bg {
-  background: linear-gradient(180deg, #b2bd94 60%, #caca9c 100%);
+  background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
   padding: 60px 20px 30px 20px;
   text-align: center;
 }
 .contact-title {
   font-size: 2.5rem;
   font-weight: 900;
-  color: #0d8ae6;
+  color: #ffffff;
   margin-bottom: 10px;
   letter-spacing: 0.01em;
   font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
@@ -249,7 +249,7 @@
   transform: translateY(-4px) scale(1.02);
 }
 .contact-form-card h2, .contact-info-card h2 {
-  color: #0d8ae6;
+  color: #059669;
   font-size: 1.4rem;
   font-weight: 700;
   margin-bottom: 18px;
@@ -275,7 +275,7 @@
 }
 .contact-form-card form input:focus,
 .contact-form-card form textarea:focus {
-  border: 1.5px solid #0d8ae6;
+  border: 1.5px solid #059669;
   outline: none;
 }
 .contact-form-card form textarea {
@@ -285,7 +285,7 @@
 .contact-btn-animated {
   width: 100%;
   padding: 13px 0;
-  background: linear-gradient(90deg, #0d8ae6 60%, #1ccfcf 100%);
+  background: linear-gradient(90deg, #059669 0%, #10b981 100%);
   color: #fff;
   font-size: 1.1rem;
   font-weight: 700;
@@ -297,7 +297,7 @@
   align-items: center;
   justify-content: center;
   gap: 10px;
-  box-shadow: 0 2px 8px rgba(37,99,235,0.10);
+  box-shadow: 0 2px 8px rgba(5,150,105,0.25);
   transition: background 0.3s, transform 0.2s;
   position: relative;
   overflow: hidden;
@@ -306,7 +306,7 @@
   transition: transform 0.3s cubic-bezier(.4,0,.2,1);
 }
 .contact-btn-animated:hover {
-  background: linear-gradient(90deg, #1ccfcf 0%, #0d8ae6 100%);
+  background: linear-gradient(90deg, #10b981 0%, #059669 100%);
   transform: translateY(-2px) scale(1.03);
 }
 .contact-btn-animated:hover .send-icon {
@@ -362,7 +362,7 @@
 /* --- Modern Expertise Section (Responsive) --- */
 .expertise-modern {
   position: relative;
-  background: linear-gradient(135deg, #eaf6fb 0%, #f6fffd 100%);
+  background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
   padding: 80px 0 60px 0;
   overflow: hidden;
   z-index: 1;
@@ -398,13 +398,13 @@
 .expertise-modern-title {
   font-size: 3.2rem;
   font-weight: 900;
-  color: #0d8ae6;
+  color: #0f172a;
   margin-bottom: 18px;
   letter-spacing: 0.01em;
   font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
 }
 .expertise-modern-title span {
-  color: #00b16a;
+  color: #059669;
 }
 .expertise-modern-desc {
   color: #555;
@@ -422,13 +422,13 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  background: #f6fffd;
+  background: #f8fafc;
   border-radius: 16px;
-  box-shadow: 0 2px 8px rgba(37,99,235,0.07);
+  box-shadow: 0 2px 8px rgba(15,23,42,0.10);
   padding: 10px 18px;
   font-size: 1.1rem;
   font-weight: 600;
-  color: #0d8ae6;
+  color: #0f172a;
   transition: background 0.3s, color 0.3s;
 }
 .expertise-tech-item img {
@@ -437,7 +437,7 @@
   display: block;
 }
 .expertise-tech-item:hover {
-  background: linear-gradient(180deg, #b2bd94 60%, #caca9c 100%);;
+  background: linear-gradient(135deg, #059669 0%, #10b981 100%);
   color: #fff;
 }
 .expertise-modern-img {
@@ -516,7 +516,7 @@
     transition: color 0.2s;
   }
   nav ul li a:hover {
-    color: #1ccfcf;
+    color: #06b6d4;
   }
 }
   .expertise-modern {
@@ -569,7 +569,7 @@
   overflow-x: auto;
 }
 .about-believe-card {
-  background: linear-gradient(135deg, #0d8ae6 0%, #1ccfcf 100%);
+  background: linear-gradient(135deg, #1e3a5f 0%, #0891b2 100%);
   color: #fff;
   border-radius: 24px;
   box-shadow: 0 8px 32px rgba(37,99,235,0.10);
@@ -590,19 +590,19 @@
   justify-content: center;
 }
 .about-believe-card:nth-child(1) {
-  background: linear-gradient(135deg, #0d8ae6 0%, #0d8ae6 100%);
+  background: linear-gradient(135deg, #1e3a5f 0%, #2c5282 100%);
 }
 .about-believe-card:nth-child(2) {
-  background: linear-gradient(135deg, #0d8ae6 0%, #1ccfcf 100%);
+  background: linear-gradient(135deg, #2c5282 0%, #0891b2 100%);
 }
 .about-believe-card:nth-child(3) {
-  background: linear-gradient(135deg, #1ccfcf 0%, #0d8ae6 100%);
+  background: linear-gradient(135deg, #0891b2 0%, #06b6d4 100%);
 }
 .about-believe-card:nth-child(4) {
-  background: linear-gradient(135deg, #1ccfcf 0%, #2ecc71 100%);
+  background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
 }
 .about-believe-card:nth-child(5) {
-  background: linear-gradient(135deg, #2ecc71 0%, #7ed957 100%);
+  background: linear-gradient(135deg, #0891b2 0%, #14b8a6 100%);
 }
 .about-believe-card .about-believe-icon {
   width: 44px;
@@ -686,7 +686,7 @@
   text-align: center;
   font-size: 4.5rem;
   font-weight: 800;
-  color: #54583d;
+  color: #0f172a;
   margin-bottom: 36px;
   letter-spacing: 0.01em;
 }
@@ -716,8 +716,8 @@
   position: relative;
 }
 .about-value-card:hover {
-  background: linear-gradient(135deg, #c9e47f 60%, #505b8d 100%);
-  box-shadow: 0 16px 60px rgba(37,99,235,0.18);
+  background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+  box-shadow: 0 16px 60px rgba(5,150,105,0.25);
 }
 .about-value-icon {
   margin-bottom: 18px;
@@ -864,13 +864,13 @@
 }
 
 /* Enhanced text glow effect */
-.glow-effect:hover {
+/* .glow-effect:hover {
   text-shadow: 
     0 0 5px rgba(102, 126, 234, 0.8),
     0 0 10px rgba(102, 126, 234, 0.6),
     0 0 15px rgba(102, 126, 234, 0.4),
     0 0 20px rgba(118, 75, 162, 0.6);
-}
+} */
 
 /* Advanced parallax effects */
 .parallax-element {
@@ -1018,21 +1018,24 @@ body::before {
 
 /* Modern CSS Variables for professional theming */
 :root {
-  --primary-gradient: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
-  --secondary-gradient: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
-  --accent-gradient: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+  --primary-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  --secondary-gradient: linear-gradient(135deg, #059669 0%, #10b981 100%);
+  --accent-gradient: linear-gradient(135deg, #0284c7 0%, #0ea5e9 100%);
   --success-gradient: linear-gradient(135deg, #10b981 0%, #059669 100%);
-  --dark-gradient: linear-gradient(135deg, #1f2937 0%, #374151 100%);
-  --professional-gradient: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #2563eb 100%);
+  --dark-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  /* --professional-gradient: linear-gradient(135deg, #0f172a 0%, #059669 50%, #0284c7 100%); */
+  --professional-gradient: linear-gradient(135deg, #0f172a 0%, #010027 50%, #0284c7 100%);
+ 
   --neutral-gradient: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
-  --glass-bg: rgba(255, 255, 255, 0.08);
+  /* --glass-bg: rgba(255, 255, 255, 0.08); */
+  --glass-bg:  #0f172a;
   --glass-border: rgba(255, 255, 255, 0.15);
-  --shadow-light: 0 4px 20px rgba(79, 70, 229, 0.15);
-  --shadow-medium: 0 8px 32px rgba(79, 70, 229, 0.2);
-  --shadow-heavy: 0 16px 48px rgba(79, 70, 229, 0.25);
-  --text-primary: #1f2937;
-  --text-secondary: #6b7280;
-  --text-light: #f9fafb;
+  --shadow-light: 0 4px 20px rgba(15, 23, 42, 0.15);
+  --shadow-medium: 0 8px 32px rgba(15, 23, 42, 0.2);
+  --shadow-heavy: 0 16px 48px rgba(15, 23, 42, 0.25);
+  --text-primary: #0f172a;
+  --text-secondary: #64748b;
+  --text-light: #f8fafc;
 }
 /* --- Modern Service Cards with Flip Animation --- */
 .services-section {
@@ -1100,20 +1103,20 @@ body::before {
 }
 .service-flip-back {
   transform: rotateY(180deg);
-  background: linear-gradient(135deg, #c9e47f 60%, #505b8d 100%);
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
   
-  box-shadow: 0 4px 24px rgba(37,99,235,0.10);
+  box-shadow: 0 4px 24px rgba(15,23,42,0.25);
   font-family: 'Segoe UI', 'Poppins', Arial, sans-serif;
 }
 .service-flip-back .service-title {
-  color: #606e88;
+  color: #ffffff;
   font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
   font-size: 1.25rem;
   font-weight: 700;
   margin-bottom: 10px;
 }
 .service-flip-back .service-detail {
-  color: #222;
+  color: #e2e8f0;
   font-size: 1.08rem;
   font-family: 'Segoe UI', Arial, sans-serif;
   line-height: 1.6;
@@ -1133,7 +1136,7 @@ body::before {
   text-align: center;
 }
 .service-desc {
-  color: #1cc6a4;
+  color: #059669;
   font-size: 1.08rem;
   text-align: center;
   margin-bottom: 0;
@@ -1200,7 +1203,7 @@ body::before {
 }
 
 .animated-gradient {
-  background: linear-gradient(-45deg, #4f46e5, #7c3aed, #2563eb, #6366f1);
+  background: linear-gradient(-45deg, #0f172a, #059669, #0284c7, #1e293b);
   background-size: 400% 400%;
   animation: gradientShift 12s ease infinite;
 }
@@ -1235,10 +1238,12 @@ body::before {
 
 /* Modern Header Styles */
 header {
-  background: rgba(255, 255, 255, 0.1);
+  /* background: rgba(255, 255, 255, 0.1); */
+  background: #0f172a72!important;  
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0);
+  border: none!important;
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   color: #fff;
   padding: 15px 30px;
@@ -1250,7 +1255,7 @@ header {
   left: 0;
   width: 100%;
   z-index: 1000;
-  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.158);
 }
 
 header:hover {
@@ -2574,18 +2579,18 @@ footer .copyright {
 .logo {
   display: flex;
   align-items: center;
-  gap: 10px; /* logo aur text ke beech gap */
+  gap: 10px;
 }
 
 .logo img {
-  height: 80px; /* logo ki height adjust kar */
-  width: auto;
+  height: auto;
+  width: 110px;
 }
 
 .logo span {
   font-size: 22px;
   font-weight: bold;
-  color: #fff; /* white header ke liye */
+  color: #fff; 
 }
 /* ---------- ABOUT PAGE ---------- */
 .hero-about {
@@ -2776,7 +2781,7 @@ footer .copyright {
 
 /* --- WHY US PAGE STYLES --- */
 .whyus-hero {
-  background: linear-gradient(180deg, #b2bd94 60%, #caca9c 100%);
+  background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
   padding: 60px 20px 30px 20px;
   text-align: center;
   position: relative;
@@ -2784,7 +2789,7 @@ footer .copyright {
 .whyus-title {
   font-size: 2.5rem;
   font-weight: 900;
-  color: #00b16a;
+  color: #ffffff;
   margin-bottom: 10px;
   letter-spacing: 0.01em;
   font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
@@ -2870,7 +2875,7 @@ footer .copyright {
   display: block;
 }
 .whyus-benefit-text strong {
-  color: #00b16a;
+  color: #0891b2;
   font-weight: 700;
 }
 .whyus-working {
@@ -2907,7 +2912,7 @@ footer .copyright {
 .whyus-working-title {
   font-size: 1.18rem;
   font-weight: 700;
-  color: #00b16a;
+  color: #0891b2;
 }
 .whyus-working-desc {
   color: #444;
@@ -2920,7 +2925,7 @@ footer .copyright {
   margin: 24px 0 0 0;
 }
 .whyus-cta-btn {
-  background: linear-gradient(90deg, #00b16a 60%, #1ccfcf 100%);
+  background: linear-gradient(90deg, #0891b2 0%, #06b6d4 100%);
   color: #fff;
   font-weight: 700;
   font-size: 1.08rem;
@@ -2933,19 +2938,19 @@ footer .copyright {
   cursor: pointer;
 }
 .whyus-cta-btn:hover {
-  background: linear-gradient(90deg, #1ccfcf 0%, #00b16a 100%);
+  background: linear-gradient(90deg, #06b6d4 0%, #0891b2 100%);
   transform: translateY(-2px) scale(1.04);
 }
 .whyus-cta-secondary {
   background: #fff;
-  color: #00b16a;
-  border: 2px solid #00b16a;
+  color: #0891b2;
+  border: 2px solid #0891b2;
 }
 .whyus-cta-secondary:hover {
   background: #eaf6fb;
 }
 .whyus-support {
-  background: linear-gradient(90deg, #00b16a 0%, #1ccfcf 100%);
+  background: linear-gradient(90deg, #1e3a5f 0%, #0891b2 100%);
   padding: 60px 0 40px 0;
   color: #fff;
   text-align: center;
@@ -3008,7 +3013,7 @@ footer .copyright {
   color: #00b16a;
 }
 .whyus-curious-btn {
-  background: linear-gradient(90deg, #00b16a 60%, #1ccfcf 100%);
+  background: linear-gradient(90deg, #0891b2 0%, #06b6d4 100%);
   color: #fff;
   font-weight: 700;
   font-size: 1.08rem;
@@ -3021,7 +3026,7 @@ footer .copyright {
   cursor: pointer;
 }
 .whyus-curious-btn:hover {
-  background: linear-gradient(90deg, #1ccfcf 0%, #00b16a 100%);
+  background: linear-gradient(90deg, #06b6d4 0%, #0891b2 100%);
   transform: translateY(-2px) scale(1.04);
 }
 @media (max-width: 900px) {
@@ -3116,7 +3121,7 @@ footer .copyright {
   padding: 28px 32px 28px 24px;
   position: relative;
   border-bottom: 4px solid;
-  border-image: linear-gradient(90deg, #00b16a 0%, #1ccfcf 100%) 1;
+  border-image: linear-gradient(90deg, #0891b2 0%, #06b6d4 100%) 1;
   transition: box-shadow 0.3s, transform 0.3s;
 }
 .whyus-benefit-row:hover {
@@ -3174,7 +3179,7 @@ footer .copyright {
 
 /* --- Additional Support Initiatives Gradient Section --- */
 .whyus-support-gradient {
-  background: linear-gradient(90deg, #0db2e6 0%, #1ccfcf 60%, #3edb8f 100%);
+  background: linear-gradient(90deg, #1e3a5f 0%, #0891b2 50%, #06b6d4 100%);
   padding: 64px 0 48px 0;
   text-align: center;
   color: #fff;
@@ -3220,7 +3225,7 @@ footer .copyright {
 }
 .whyus-support-card-gradient:hover .whyus-support-icon-gradient img {
   transform: scale(1.13) rotate(-6deg);
-  filter: brightness(1.2) invert(0) drop-shadow(0 4px 18px #fff) drop-shadow(0 2px 12px #1ccfcf);
+  filter: brightness(1.2) invert(0) drop-shadow(0 4px 18px #fff) drop-shadow(0 2px 12px #06b6d4);
 }
 .whyus-support-title-gradient {
   font-size: 1.35rem;
@@ -3333,7 +3338,7 @@ footer .copyright {
   transition: color 0.2s;
 }
 .whyus-footer-links ul li a:hover {
-  color: #1ccfcf;
+  color: #06b6d4;
 }
 .whyus-footer-contact-icon {
   display: inline-flex;
@@ -3350,7 +3355,7 @@ footer .copyright {
   height: 16px;
 }
 .whyus-footer-bottom {
-  background: linear-gradient(90deg, #1ccfcf 0%, #3edb8f 100%);
+  background: linear-gradient(90deg, #0891b2 0%, #06b6d4 100%);
   color: #fff;
   display: flex;
   flex-wrap: wrap;
@@ -3412,12 +3417,12 @@ footer .copyright {
 .whyus-curious-cta-title {
   font-size: 2rem;
   font-weight: 700;
-  color: #13b77a;
+  color: #0891b2;
   flex: 1;
   text-align: left;
 }
 .whyus-curious-cta-btn {
-  background: #13b77a;
+  background: #0891b2;
   color: #fff;
   font-size: 1.1rem;
   font-weight: 600;
@@ -3430,7 +3435,7 @@ footer .copyright {
   display: inline-block;
 }
 .whyus-curious-cta-btn:hover {
-  background: #0d8ae6;
+  background: #06b6d4;
   color: #fff;
   transform: translateY(-2px) scale(1.04);
 }
@@ -3449,7 +3454,7 @@ footer .copyright {
 
 /* --- Schedule a Call Page Styles --- */
 .schedule-call-hero-bg {
-  background: linear-gradient(180deg, #b2bd94 60%, #caca9c 100%);
+  background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
   padding: 48px 0 18px 0;
   text-align: center;
   position: relative;
@@ -3463,17 +3468,17 @@ footer .copyright {
 .schedule-call-title {
   font-size: 2.6rem;
   font-weight: 800;
-  color: #13b77a;
+  color: #ffffff;
   margin-bottom: 8px;
   font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
 }
 .schedule-call-subtitle {
   font-size: 1.18rem;
-  color: #444;
+  color: #e2e8f0;
   margin-bottom: 12px;
 }
 .schedule-call-breadcrumbs {
-  color: #000000;
+  color: #ffffff;
   font-size: 1rem;
   font-weight: bold;
   margin-top: 8px;
@@ -3520,7 +3525,7 @@ footer .copyright {
 }
 .schedule-call-form-group label {
   font-weight: 600;
-  color: #13b77a;
+  color: #059669;
   font-size: 1rem;
   margin-bottom: 4px;
 }
@@ -3528,7 +3533,7 @@ footer .copyright {
 .schedule-call-form-group select,
 .schedule-call-form-group textarea {
   padding: 14px 16px;
-  border: 1.5px solid #b2e6d4;
+  border: 1.5px solid #cbd5e1;
   border-radius: 10px;
   font-size: 1rem;
   background: #fff;
@@ -3540,9 +3545,9 @@ footer .copyright {
 .schedule-call-form-group input:focus,
 .schedule-call-form-group select:focus,
 .schedule-call-form-group textarea:focus {
-  border: 1.5px solid #13b77a;
+  border: 1.5px solid #059669;
   outline: none;
-  box-shadow: 0 0 0 3px rgba(19, 183, 122, 0.1);
+  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.15);
   transform: translateY(-1px);
 }
 .schedule-call-form-group textarea {
@@ -3588,7 +3593,7 @@ footer .copyright {
   font-size: 1.1rem;
   color: #222;
   border-left: 5px solid transparent;
-  border-image: linear-gradient(135deg, #00b16a 0%, #1ccfcf 100%) 1;
+  border-image: linear-gradient(135deg, #0891b2 0%, #06b6d4 100%) 1;
   transition: all 0.3s ease;
   cursor: pointer;
 }

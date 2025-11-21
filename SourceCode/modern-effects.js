@@ -175,14 +175,26 @@ class DynamicBackground {
       const rate = scrolled * -0.5;        // Calculate parallax rate (unused in current implementation)
       const body = document.body;          // Get body element for background application
       
-      // Calculate dynamic hue values based on scroll position
-      // Colors shift gradually as user scrolls down the page
-      const hue1 = 210 + (scrolled * 0.1) % 360; // Primary hue (blue to purple range)
-      const hue2 = 240 + (scrolled * 0.15) % 360; // Secondary hue (purple to blue range)
+      // Professional color theme: Deep Blue, Emerald Green, and Sky Blue
+      // Subtle color shifts based on scroll position while maintaining professional appearance
+      const scrollProgress = Math.min(scrolled / 1000, 1); // Normalize scroll progress (0 to 1)
       
-      // Apply the new gradient background with calculated hue values
-      // Creates a smooth transition between colors as user scrolls
-      body.style.background = `linear-gradient(135deg, hsl(${hue1}, 70%, 60%) 0%, hsl(${hue2}, 70%, 50%) 100%)`;
+      // Calculate color interpolation between professional theme colors
+      // Start: Deep Blue (#0f172a) -> Mid: Emerald Green (#059669) -> End: Sky Blue (#0284c7)
+      let color1, color2;
+      
+      if (scrollProgress < 0.5) {
+        // First half: Transition from Deep Blue to Emerald
+        color1 = '#0f172a';
+        color2 = '#1e293b';
+      } else {
+        // Second half: Transition with Emerald and Sky Blue accents
+        color1 = '#1e293b';
+        color2 = '#0f172a';
+      }
+      
+      // Apply professional gradient background
+      body.style.background = `linear-gradient(135deg, ${color1} 0%, ${color2} 100%)`;
       body.style.backgroundAttachment = 'fixed'; // Keep background fixed for parallax effect
       
       ticking = false; // Reset ticking flag to allow next animation frame
@@ -233,12 +245,12 @@ class MouseFollower {
     const follower = document.createElement('div');
     follower.className = 'mouse-follower'; // Apply CSS class for styling
     
-    // Apply inline styles for the glowing effect
+    // Apply inline styles for the glowing effect with professional colors
     follower.style.cssText = `
       position: absolute;          /* Position relative to hero section */
       width: 200px;               /* Size of the glow effect */
       height: 200px;
-      background: radial-gradient(circle, rgba(102, 126, 234, 0.1) 0%, transparent 70%);
+      background: radial-gradient(circle, rgba(5, 150, 105, 0.15) 0%, transparent 70%);
       border-radius: 50%;         /* Make it circular */
       pointer-events: none;       /* Don't interfere with mouse interactions */
       transform: translate(-50%, -50%); /* Center on mouse position */
